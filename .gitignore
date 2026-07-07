@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.tpenc
+# tp_lab_key.txt
+# manifest.json
+# decrypted_output/
